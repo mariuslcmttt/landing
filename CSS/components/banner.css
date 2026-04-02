@@ -1,0 +1,21 @@
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url("../images/restaurant-banner.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 140px 0;
+  color: white;
+}
+
+.banner h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  max-width: 700px;
+}
+
+.banner p {
+  font-size: 22px;
+  margin-bottom: 30px;
+  max-width: 650px;
+  line-height: 1.5;
+}
